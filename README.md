@@ -29,6 +29,9 @@ cmake --build --preset linux-debug
 ./build/debug/src/meu_app
 ```
 
+## Other examples
+I'll release some other examples in different branches of this repo.
+
 ## License
 MIT License
 
