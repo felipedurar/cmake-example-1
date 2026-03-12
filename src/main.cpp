@@ -1,10 +1,6 @@
-
-#include <fmt/core.h>
-#include <spdlog/spdlog.h>
+#include "app/app.hpp"
 
 int main() {
-    std::string texto = "Olá Mundo";
-    spdlog::info("Mensagem: {}", texto);
-    fmt::print("Executando app: {}\n", texto);
+    run_app();
     return 0;
 }
